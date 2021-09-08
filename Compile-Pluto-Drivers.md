@@ -55,4 +55,4 @@ sudo ldconfig
 ```
 
 # Test It
-Plug a pluto in, and run `iio_info -s`.  Copy the `usb:1.57.5`.  Make a gnuradio block "PlutoSDR Source" and paste it into the "Device URI" field and try it.
+Plug a pluto in, and run `iio_info -s` or `iio_info -u usb:`  Copy the `usb:1.57.5`.  Make a gnuradio block "PlutoSDR Source" and paste it into the "Device URI" field and try it.
