@@ -11,7 +11,7 @@ sudo zypper in python-devel swig
 
 # Ubuntu Dependencies
 ```bash
-sudo apt-get install python-dev swig libboost-all-dev doxygen cmake libxml2-dev flex bison libaio-dev
+sudo apt-get install python-dev swig libboost-all-dev doxygen cmake libxml2-dev flex bison libaio-dev libavahi-client-dev libavahi-common-dev
 ```
 
 # Install
