@@ -14,6 +14,8 @@ sudo zypper in python-devel swig
 sudo apt-get install python-dev swig libboost-all-dev doxygen cmake libxml2-dev flex bison libaio-dev libavahi-client-dev libavahi-common-dev
 ```
 
+You can install gnuradio using the ubuntu system installer first, and then run through these steps.
+
 # Install
 ```bash
 git clone https://github.com/analogdevicesinc/libiio
